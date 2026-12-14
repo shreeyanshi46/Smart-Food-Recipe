@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Food Recipe</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="logo">🍳 Smart Recipe</div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#explore">Explore Recipes</a>
+            <a href="#favorites">❤️ Favourites</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header id="home" class="hero">
+
+        <div class="hero-content">
+            <span class="hero-tag">🍽️ Delicious food, made simple</span>
+
+            <h1>
+                Discover Your Next
+                <span>Favourite Recipe!</span>
+            </h1>
+
+            <p>
+                Explore delicious recipes, discover new flavours
+                and cook something amazing with ingredients
+                available in your kitchen.
+            </p>
+
+            <a href="#explore" class="hero-btn">
+                Explore Recipes →
+            </a>
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- SEARCH SECTION -->
+        <section class="search-section">
+
+            <div class="section-heading">
+                <span>FIND SOMETHING DELICIOUS</span>
+                <h2>What Would You Like to Cook?</h2>
+                <p>Search your favourite dishes or ingredients.</p>
+            </div>
+
+            <div class="search-controls">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="🔍 Search recipes or ingredients..."
+                    autocomplete="off"
+                >
+
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                    <option value="Breakfast">Breakfast</option>
+                    <option value="Lunch">Lunch</option>
+                    <option value="Dinner">Dinner</option>
+                    <option value="Snacks">Snacks</option>
+                </select>
+
+                <select id="sortFilter">
+                    <option value="recommended">Recommended</option>
+                    <option value="low-high">Low to High Time</option>
+                    <option value="high-low">High to Low Time</option>
+                    <option value="rating">Highest Rating</option>
+                </select>
+
+            </div>
+
+        </section>
+
+        <!-- EXPLORE RECIPES -->
+        <section id="explore" class="recipes-section">
+
+            <div class="section-heading">
+                <span>EXPLORE AND ENJOY</span>
+                <h2>Explore Delicious Recipes</h2>
+                <p>Find something tasty for every occasion.</p>
+            </div>
+
+            <div id="recipeContainer" class="recipe-grid">
+                <!-- JavaScript displays recipes here -->
+            </div>
+
+            <p id="noResults" class="no-results">
+                No recipes found. Try another search!
+            </p>
+
+        </section>
+
+        <!-- FAVOURITE RECIPES -->
+        <section id="favorites" class="favorites-section">
+
+            <div class="section-heading">
+                <span>YOUR PERSONAL COLLECTION</span>
+                <h2>❤️ My Favourite Recipes</h2>
+                <p>Your saved recipes are collected here.</p>
+            </div>
+
+            <div id="favoriteContainer" class="favorite-grid">
+                <!-- Favourite recipes appear here -->
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>🍳 Smart Food Recipe</h3>
+        <p>Discover • Cook • Enjoy</p>
+        <p>© 2026 Smart Food Recipe. All rights reserved.</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
